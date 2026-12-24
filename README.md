@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Matt Pearson 👋
 
-<!--
-**mattpearson-dev/mattpearson-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the founder of Ovrava Studio, focused on building AI-powered systems, workflow automation and digital products.
 
-Here are some ideas to get you started:
+## What I Build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI-powered systems and intelligent workflows
+- Business process automation
+- Websites and digital experiences
+- Multimedia production systems
+- Integrated tools and custom digital solutions
+
+## Featured Project — Creative Engine
+
+A proprietary AI-assisted multimedia production and automation system.
+
+Designed to support:
+
+- Programmatic animation and video rendering
+- Cinematic product demonstrations and visual effects
+- Automated captioning, narration synchronization and audio mixing
+- Repeatable production workflows
+- Structured testing and quality assurance
+
+## Technical Focus
+
+Python · Artificial Intelligence · AI Agents · Workflow Automation · Systems Integration · Web Development
+
+## Ovrava Studio
+
+Building practical digital solutions that help businesses create, automate and grow.
+
+## Connect
+
+- [Ovrava Studio](https://ovrava.com/)
+- [Peerlist](https://peerlist.io/mattpearson)
